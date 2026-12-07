@@ -1,5 +1,21 @@
 # Changelog
 
+## v0.1.17 (2026-12-07)
+
+[Compare changes](https://github.com/thememium/usepr/compare/v0.1.16...v0.1.17)
+
+### 💅 Refactors
+
+- **git**: reverse git log order ([5129df5](https://github.com/thememium/usepr/commit/5129df58c5095070c41574d67b908d946274d3ff))
+
+### ✅ Tests
+
+- add test for commit ordering with --reverse flag ([49d4f21](https://github.com/thememium/usepr/commit/49d4f211766a9aed9889d419bdfbc66a8faa8d9a))
+
+### Contributors
+
+- Edward Boswell <thememium@gmail.com>
+
 ## v0.1.16 (2026-11-27)
 
 [Compare changes](https://github.com/thememium/usepr/compare/v0.1.15...v0.1.16)
