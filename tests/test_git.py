@@ -374,6 +374,17 @@ class TestGetCommitsBetween:
         assert "%b" in fmt_arg
 
     @patch("subprocess.run")
+    def test_orders_commits_oldest_first(self, mock_run: MagicMock) -> None:
+        result_mock = MagicMock()
+        result_mock.stdout = ""
+        mock_run.return_value = result_mock
+
+        get_commits_between("/repo", "v1.0", "HEAD")
+
+        cmd = mock_run.call_args[0][0]
+        assert "--reverse" in cmd
+
+    @patch("subprocess.run")
     def test_no_trailing_separator_in_output(self, mock_run: MagicMock) -> None:
         result_mock = MagicMock()
         result_mock.stdout = "feat: one----feat: two----"
