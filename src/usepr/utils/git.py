@@ -71,7 +71,7 @@ def get_commits_between(
         prev_tag = get_default_branch(repo_path)
     rng = f"{prev_tag}..{latest_tag}"
     result = subprocess.run(
-        ["git", "log", "--no-merges", f"--format={fmt}", rng],
+        ["git", "log", "--reverse", "--no-merges", f"--format={fmt}", rng],
         cwd=repo_path,
         capture_output=True,
         text=True,
